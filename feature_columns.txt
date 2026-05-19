@@ -1,0 +1,13 @@
+X2 house age
+X3 distance to the nearest MRT station
+X4 number of convenience stores
+X5 latitude
+X6 longitude
+distance_to_center
+year
+month
+age_group_encoded
+store_cat_none
+store_cat_few
+store_cat_moderate
+store_cat_many
